@@ -9,6 +9,17 @@ get eaten stale, in the middle of the night, while I am fixing
 code that was fine yesterday. It is specific, it stings a little
 because it is true, and it lands without any explaining: eat the
 good biscuits now, while they are still good.
+
+Revision notes: the line is built to be read in one breath and
+to need no context beyond itself. It opens with a direct address
+("Kid"), so it is unmistakably a message to a younger self and
+not a slogan for anyone. The middle names the habit plainly -
+the biscuits were never really "for a special day" - and the
+ending supplies the one image that makes the warning stick:
+stale biscuits at 2 a.m. over code that worked yesterday. The
+revision cut the setup down to a single clause so the turn lands
+faster, and kept the sting: the special day never arrives, the
+biscuits just go stale.
 """
 
 import os
@@ -17,7 +28,10 @@ import os
 # Addressed directly to my younger self ("Kid"), built on one
 # concrete memory - saving the good biscuits - and one concrete
 # image of the future - stale biscuits at 2 a.m. over broken code.
-LINE = "Kid, stop saving the good biscuits for a special day - you'll eat them stale at 2 a.m. debugging code that worked yesterday."
+# Revised to drop the wordy setup: the biscuits were never "for
+# a special day", so the line says so outright and gets to the
+# stale 2 a.m. payoff sooner.
+LINE = "Kid, the good biscuits aren't for a special day - you'll eat them stale at 2 a.m., debugging code that worked yesterday."
 
 
 def validate(text):
